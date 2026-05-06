@@ -36,3 +36,4 @@ lesson commit 35 - Wed May  6 22:41:38 MSK 2026
 lesson commit 36 - Wed May  6 22:41:38 MSK 2026
 lesson commit 37 - Wed May  6 22:41:38 MSK 2026
 lesson commit 38 - Wed May  6 22:41:38 MSK 2026
+lesson commit 39 - Wed May  6 22:41:38 MSK 2026
