@@ -84,3 +84,4 @@ lesson commit 83 - Wed May  6 22:41:40 MSK 2026
 lesson commit 84 - Wed May  6 22:41:40 MSK 2026
 lesson commit 85 - Wed May  6 22:41:41 MSK 2026
 lesson commit 86 - Wed May  6 22:41:41 MSK 2026
+lesson commit 87 - Wed May  6 22:41:41 MSK 2026
